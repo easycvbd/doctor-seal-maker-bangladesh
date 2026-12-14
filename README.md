@@ -1,51 +1,40 @@
-# Doctor Seal Maker Bangladesh — Easy CV BD | ডাক্তার সিল মেকার অনলাইন
+# ডাক্তারের সিল ও স্বাক্ষর মেকার — Doctor Seal Maker Bangladesh
 
-**Doctor seal / signature seal maker online for Bangladesh.** Design a doctor's seal with name, degree, BMDC/reg. no. and chamber details using the Easy CV BD tool, then download/print. Public demo/SEO guide only, README only, no source code. Use only your own genuine details.
+নতুন চেম্বার বা ডিজিটাল প্রেসক্রিপশনের জন্য **ডাক্তারের সিল** দরকার হলে Easy CV BD-এর এই টুলে নাম, ডিগ্রি, BMDC রেজিস্ট্রেশন নম্বর ও চেম্বারের ঠিকানা লিখলেই live preview-তে সিল তৈরি — transparent PNG download করে প্রেসক্রিপশন, লেটারহেড বা রাবার স্ট্যাম্প বানানোর কাজে ব্যবহার করা যায়।
 
-**বাংলাদেশের জন্য অনলাইন ডাক্তার সিল/স্বাক্ষর সিল মেকার।** Easy CV BD টুল দিয়ে নাম, ডিগ্রি, BMDC/রেজি. নং ও চেম্বারের বিবরণসহ ডাক্তারের সিল ডিজাইন করে ডাউনলোড/প্রিন্ট করুন। শুধু পাবলিক ডেমো/SEO গাইড, শুধু README, কোনো সোর্স কোড নেই। শুধু নিজের প্রকৃত তথ্য ব্যবহার করুন।
+👉 **[ডাক্তারের সিল তৈরি করুন](https://easycvbd.com/tools/bangladesh-biomedical-signature.php)**
 
-## Live tool / লাইভ টুল
+## সিলে যা যা থাকে
 
-👉 https://easycvbd.com/tools/bangladesh-biomedical-signature.php
+- **ডাক্তারের নাম** — বাংলা বা English, দুই ভাষাতেই লেখা যায়
+- **ডিগ্রি ও পদবি** — যেমন MBBS, FCPS (Medicine)
+- **BMDC রেজিস্ট্রেশন নম্বর** — আলাদা লাইনে স্পষ্টভাবে
+- **চেম্বার/হাসপাতালের ঠিকানা** — চেম্বারের বিবরণ
+- **নিজের স্বাক্ষর** — transparent PNG দিলে সিলের সঙ্গে স্বাক্ষরও যোগ হয়
 
-All tools / সব টুল: https://easycvbd.com/tools.php | Main site / মূল সাইট: https://easycvbd.com/
+## ডিজাইনের বিকল্প
 
-## Features (English)
+- **আকৃতি** — Rectangle (আয়তাকার), Circle (গোলাকার) বা Oval (ডিম্বাকার)
+- **কালির রং** — লাল, নীল, সবুজ, কালো অথবা নিজের পছন্দের রঙ
+- **ব্যাকগ্রাউন্ড** — transparent বা সাদা
+- **Live preview** — লেখা বদলালেই সিলের রূপ সঙ্গে সঙ্গে দেখা যায়; বড় নামও লাইনের ভেতর মানিয়ে নেয়
 
-- Doctor seal design in the browser
-- Name, degree, registration, chamber lines
-- Download/print-ready seal
-- Mobile and computer friendly
+## কীভাবে বানাবেন
 
-## ফিচারসমূহ (বাংলা)
+1. নাম, ডিগ্রি, BMDC নম্বর ও চেম্বারের ঠিকানা লিখুন।
+2. আকৃতি, রঙ ও ব্যাকগ্রাউন্ড বেছে preview দেখুন।
+3. **PNG download** করে প্রেসক্রিপশন বা স্ট্যাম্পের কাজে ব্যবহার করুন।
 
-- ব্রাউজারেই ডাক্তার সিল ডিজাইন
-- নাম, ডিগ্রি, রেজিস্ট্রেশন, চেম্বারের লাইন
-- ডাউনলোড/প্রিন্ট-রেডি সিল
-- মোবাইল ও কম্পিউটারে চলে
+শুধু নিজের সঠিক তথ্য ব্যবহার করুন; অন্যের নামে সিল বানানো আইনত দণ্ডনীয় হতে পারে।
 
-## How to use / কীভাবে ব্যবহার করবেন
+## সাধারণ প্রশ্ন
 
-1. Open the live tool. / লাইভ টুল খুলুন।
-2. Enter your genuine doctor details. / নিজের প্রকৃত ডাক্তারি তথ্য দিন।
-3. Download/print the seal. / সিল ডাউনলোড/প্রিন্ট করুন।
+**রাবার স্ট্যাম্প বানানো যাবে?**
+হ্যাঁ, download করা PNG প্রেসে দিয়ে স্ট্যাম্প বানানো যায়।
 
-## Screenshot / স্ক্রিনশট
+**স্বাক্ষর ছাড়া সিল হবে?**
+হবে, স্বাক্ষর যোগ করা ঐচ্ছিক।
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+---
 
-## Keywords / কিওয়ার্ড
-
-doctor seal maker bangladesh, doctor signature seal, ডাক্তার সিল মেকার, ডাক্তারের সিল ডিজাইন, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Free to start?** Yes, in the browser.
-**Whose details?** Only your own genuine details.
-**Source code?** No, README-only demo.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**ফ্রি শুরু করা যাবে কি?** হ্যাঁ, ব্রাউজারেই।
-**কার তথ্য দেব?** শুধু নিজের প্রকৃত তথ্য।
-**সোর্স কোড আছে কি?** না, শুধু README ডেমো।
+*Easy CV BD — ডাক্তারের সিল, CV ও career tools: [easycvbd.com](https://easycvbd.com/)*
